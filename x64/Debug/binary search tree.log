@@ -1,0 +1,3 @@
+﻿  binary search tree.cpp
+C:\Users\lenovo\source\repos\binary search tree\binary search tree\binary search tree.cpp(68,1): warning C4717: 'bst::preorder': recursive on all control paths, function will cause runtime stack overflow
+  binary search tree.vcxproj -> C:\Users\lenovo\source\repos\binary search tree\x64\Debug\binary search tree.exe
